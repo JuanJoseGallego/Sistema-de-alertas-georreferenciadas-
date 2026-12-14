@@ -1,0 +1,5 @@
+Migrations/
+bin/
+obj/
+publish/
+secrets.json

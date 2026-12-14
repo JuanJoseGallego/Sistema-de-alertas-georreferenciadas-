@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Ciudadano Alerta</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+    <string name="send_location">Send Location</string>
+    <string name="request_success">Location sent successfully</string>
+    <string name="request_failed">Failed to send location</string>
+    <string name="error_empty_fields">Please fill in both fields</string>
+    <string name="error_invalid_number">Latitude and longitude must be valid numbers</string>
+</resources>
